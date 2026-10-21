@@ -1,4 +1,4 @@
-# ذاكرة — SaaS ترميم الصور
+# مُرمِم — SaaS ترميم الصور
 
 ## البنية
 ```
@@ -27,7 +27,7 @@ morammem-saas/
 
 ## النشر على Railway
 ```bash
-git init && git add . && git commit -m "ذاكرة v1"
+git init && git add . && git commit -m "مُرمِم v1"
 # ارفع على GitHub → Railway → Deploy from repo
 ```
 

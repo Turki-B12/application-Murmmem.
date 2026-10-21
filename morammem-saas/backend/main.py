@@ -456,7 +456,7 @@ async def create_payment(req: PaymentRequest):
         payload = {
             "amount":      int(req.amount * 100),  # Moyasar uses halalas
             "currency":    req.currency,
-            "description": f"ذاكرة — {req.plan}",
+            "description": f"مُرمِم — {req.plan}",
             "callback_url": f"{BASE_URL}/payment/callback",
             "metadata":    {"email": req.email, "plan": req.plan},
             "source":      {"type": "creditcard"},
@@ -485,7 +485,7 @@ async def create_payment(req: PaymentRequest):
             "source":   {"id": "src_all"},
             "redirect": {"url": f"{BASE_URL}/payment/callback"},
             "reference": {"transaction": f"zakira_{req.plan}"},
-            "description": f"ذاكرة — {req.plan}",
+            "description": f"مُرمِم — {req.plan}",
         }
         r = urllib.request.Request(
             "https://api.tap.company/v2/charges",
